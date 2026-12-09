@@ -1,1 +1,7 @@
 minimumReleaseAge: 10080
+allowBuilds:
+  '@nestjs/core': false
+  '@scarf/scarf': false
+  ccxt: false
+  protobufjs: false
+  unrs-resolver: false
